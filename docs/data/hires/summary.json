@@ -1,5 +1,5 @@
 {
-  "run": "2026-11-23 18:13 UTC",
+  "run": "2026-11-30 19:03 UTC",
   "periods": {
     "baseline": [
       "2020-07-26",
@@ -186,5 +186,5 @@
       "area_ha": 0.36
     }
   ],
-  "runtime_min": 0.9
+  "runtime_min": 0.8
 }
